@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+    <TitleID>
+        <ID>CUSA00661</ID>
+    </TitleID>
+    <!-- wo3u-60fps (Quina, 2026-12-19): WARRIORS OROCHI 3 Ultimate, eboot 01.02. The game keeps two frame intervals in
+         vblanks: the logic interval (0x99df00 stores it at 0xf78144, with 60/n at 0xf78148 and as a float at 0xf7814c)
+         and the frame interval (0x99df30: 0xf78150, 60/n at 0xf78154 and 0xf78158, then the display's swap interval,
+         flip rate n-1). Menus ask for 1 (60 FPS), battles for 2 (30 FPS), and the game's time step follows the
+         interval. Both functions now take 1 whatever they are asked: 60 FPS everywhere at the game's own speed.
+         Each site: push 1 / pop rdi (rcx), the store moved 3 bytes (its rip offset 3 less), eax = 60 (60 / 1) without
+         the division. -->
+    <Metadata Title="WARRIORS OROCHI 3 Ultimate" Name="60 FPS" Note="Runs battles at 60 FPS like the menus (the game's own logic and frame interval forced to 1 vblank; the game keeps its speed). Needs a phone or PC that holds 60, and the FPS limit at 60." Author="Quina (wo3u-60fps)" PatchVer="1.0" AppVer="01.02" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x99df00" Value="6a015f488d053aa25d008938b83c00000090" Pattern="48 8d 05 3d a2 5d 00 89 38 b8 3c 00 00 00 31 d2 f7 f7 48 8d" At="0x0" />
+            <Line Type="bytes" Address="0x99df34" Value="6a0159488d0512a25d008908b83c000000909090" Pattern="55 48 89 e5 89 f9 48 8d 05 13 a2 5d 00 89 08 b8 3c 00 00 00 31 d2 f7 f1" At="0x4" />
+        </PatchList>
+    </Metadata>
+</Patch>

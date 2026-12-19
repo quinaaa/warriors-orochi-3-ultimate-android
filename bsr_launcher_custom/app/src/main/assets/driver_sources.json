@@ -1,0 +1,76 @@
+{
+  "sources": [
+    {
+      "id": "panvk-faux123",
+      "name": "PanVK faux123 (Mali)",
+      "description": "Mesa PanVK by faux123 for Arm Mali on the stock mali_kbase kernel driver. One universal package for Mali-G57, G77, G610 and G710 (Pixel 7). Experimental. Pick the .adpkg.zip.",
+      "apiUrl": "https://api.github.com/repos/faux123/panvk-faux123-driver-pixel7/releases",
+      "repoUrl": "https://github.com/faux123/panvk-faux123-driver-pixel7",
+      "gpuVendor": "arm"
+    },
+    {
+      "id": "jimvulkan-mali-panvk",
+      "name": "PanVK Mesa 27 (Mali, JimVulkan)",
+      "description": "JimVulkan's PanVK on Mesa 27.0.0-devel for Arm Mali on stock Android (kbase, no root): Bifrost, Valhall G57/G68/G77/G78 and CSF G610/G710/G615/G715/G720, Dimensity included. Android 12 or newer.",
+      "apiUrl": "https://api.github.com/repos/JimVulkan/mali-panvk/releases",
+      "repoUrl": "https://github.com/JimVulkan/mali-panvk",
+      "gpuVendor": "arm"
+    },
+    {
+      "id": "turnip-faux123",
+      "name": "Turnip faux123 (Adreno)",
+      "description": "faux123's Turnip builds for Adreno 6xx, 7xx and 8xx.",
+      "apiUrl": "https://api.github.com/repos/faux123/turnip-faux123-driver/releases",
+      "repoUrl": "https://github.com/faux123/turnip-faux123-driver",
+      "gpuVendor": "qualcomm"
+    },
+    {
+      "id": "banners-turnip",
+      "name": "Banners Turnip",
+      "description": "The412Banner's community Turnip builds, updated often, for Adreno 6xx to 8xx.",
+      "apiUrl": "https://api.github.com/repos/The412Banner/Banners-Turnip/releases",
+      "repoUrl": "https://github.com/The412Banner/Banners-Turnip",
+      "gpuVendor": "qualcomm"
+    },
+    {
+      "id": "purple-turnip",
+      "name": "Purple Turnip",
+      "description": "MrPurple666's Turnip builds, aimed at stability and compatibility.",
+      "apiUrl": "https://api.github.com/repos/MrPurple666/purple-turnip/releases",
+      "repoUrl": "https://github.com/MrPurple666/purple-turnip",
+      "gpuVendor": "qualcomm"
+    },
+    {
+      "id": "k11mch1-adrenotools",
+      "name": "K11MCH1 AdrenoTools Drivers",
+      "description": "K11MCH1's AdrenoTools driver collection, with branches for older devices.",
+      "apiUrl": "https://api.github.com/repos/K11MCH1/AdrenoToolsDrivers/releases",
+      "repoUrl": "https://github.com/K11MCH1/AdrenoToolsDrivers",
+      "gpuVendor": "qualcomm"
+    },
+    {
+      "id": "stevenmxz-adrenotools",
+      "name": "StevenMXZ Adreno Tools Drivers",
+      "description": "StevenMXZ's Turnip builds, following upstream Mesa closely.",
+      "apiUrl": "https://api.github.com/repos/StevenMXZ/Adreno-Tools-Drivers/releases",
+      "repoUrl": "https://github.com/StevenMXZ/Adreno-Tools-Drivers",
+      "gpuVendor": "qualcomm"
+    },
+    {
+      "id": "whitebelyash-adrenotools",
+      "name": "whitebelyash AdrenoTools Drivers",
+      "description": "whitebelyash's Turnip builds, several versions to choose from.",
+      "apiUrl": "https://api.github.com/repos/whitebelyash/AdrenoToolsDrivers/releases",
+      "repoUrl": "https://github.com/whitebelyash/AdrenoToolsDrivers",
+      "gpuVendor": "qualcomm"
+    },
+    {
+      "id": "diskdvd-turnip-a8xx",
+      "name": "Turnip A8XX",
+      "description": "DiskDVD's Turnip variant for Adreno 8xx.",
+      "apiUrl": "https://api.github.com/repos/DiskDVD/TurniptoolsA8XX/releases",
+      "repoUrl": "https://github.com/DiskDVD/TurniptoolsA8XX",
+      "gpuVendor": "qualcomm"
+    }
+  ]
+}

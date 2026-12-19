@@ -1,0 +1,17 @@
+# never in this repository: game files and anything made from them
+*.pkg
+*.bin
+*.elf
+*.prx
+*.sprx
+*.apk
+eboot*
+boot-linked*
+*recomp*.so
+chunk_*.c
+wo3u_wide.xml
+dw8_assets_violet/
+dmc_android/
+B4S-Android/
+dmc_deps/
+out/
